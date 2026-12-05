@@ -1,0 +1,72 @@
+THE WORLD TODAY — FRIDAY, 4 DECEMBER 2026
+Entry for the make.fun bounty news-image-20261204:
+"Sum up 4 December's world news in one image."
+
+CONCEPT
+A classic newspaper front page, 1024x1024, drawn from scratch with
+Python/Pillow (main.py, deterministic — no clock, no randomness). Masthead
+"THE WORLD TODAY — FRIDAY, 4 DECEMBER 2026", one hero story with a small
+drawn scene (jet over the sea, drone boat), six more stories in a 2x3 grid,
+and an "ALSO TODAY" ticker. The judge sees only this image, so the date and
+the day's events are all written on the page itself.
+
+STORIES (each cross-verified against at least two independent live sources
+on 4-5 December 2026; all events happened or were first reported on
+Friday 4 December 2026)
+
+1. HERO — U.S. F-16 goes down near the Strait of Hormuz; pilot rescued by
+   an unmanned drone boat. Cause still unconfirmed; the Pentagon is
+   treating it as a likely shoot-down by an Iranian surface-to-air missile.
+   Sources: The Wall Street Journal (first report, via The Aviationist /
+   Xinhua); Associated Press; Military Times; CNN (via The Aviationist).
+2. U.S. jobs: nonfarm payrolls fell 6,000 in November — first monthly loss
+   since July, against forecasts of a rise — while unemployment dipped to
+   4.0%. The Fed is still expected to raise rates next week.
+   Sources: Reuters (via KTWB / WTBX); U.S. Bureau of Labor Statistics
+   figures via Zacks.
+3. Explosion at Russia's Sarov nuclear weapons research centre kills five
+   staff; officials say no radiation leaked and no danger to the public.
+   Sources: Reuters (via WDSM / Just Security Early Edition); Associated
+   Press (via WSB); Fox News / UATV.
+4. Ukraine hits Russia's Sverdlov explosives plant — Russia's only producer
+   of the octogen and hexogen high explosives used in Iskander, Kinzhal and
+   Zircon missiles — plus the 53rd GRAU arsenal and a military intelligence
+   centre.
+   Sources: Reuters (via WDSM); Ukrainian General Staff via Reuters.
+5. Russian ballistic missiles strike Kyiv on Friday evening, killing two
+   people and wounding at least eleven.
+   Sources: Reuters (via 947 The Beast); SANA / AFP via EuropeSays.
+6. Nvidia misses its quarterly 10-Q filing deadline; shares fall 7.8%,
+   wiping about $270 billion off its value. OpenAI's annualised revenue was
+   reported flat at about $50 billion, ~20% below its own target; the
+   Nasdaq fell 2.4%.
+   Sources: Semafor (via Reuters / Motley Fool); The Wall Street Journal
+   (via Motley Fool / BBN Times); ETF.net.
+7. Death toll in Indonesia's Papua unrest rises to 62, with 69 injured and
+   more than 11,000 displaced, after days of violence following the 1 Dec
+   independence anniversary.
+   Sources: Associated Press (via The Reflector / KTSA); The Guardian (via
+   Vocemundi); Reuters (via Vocemundi); Xinhua.
+
+TICKER (also today, each from live 4 Dec reporting)
+- John Bolton, former Trump national security adviser, sentenced to six
+  months in prison for mishandling classified information (AP via WCMU;
+  NBC Palm Springs).
+- Gadi Eisenkot nears a deal to form Israel's next government ahead of the
+  Sunday 6 December mandate deadline (TV7 Israel News; Middle East
+  Politics weekly brief).
+- Gaza stabilisation force commander: up to 500 troops could deploy within
+  60 days (TV7 Israel News; Board of Peace via Middle East Politics).
+- Storm kills three in Southern California and Mexico (Associated Press
+  via TFI Online).
+
+FACT CHECKING NOTES
+- The F-16 story says the cause is UNCONFIRMED on purpose: Trump said it
+  was unclear whether the jet was hit or had a mechanical problem; the
+  Pentagon treats it as a likely shoot-down. Both are stated.
+- "First monthly loss since July" for U.S. payrolls is per the 4 Dec
+  reporting (Longbridge / Reuters context).
+- The Kyiv evening strike (2 killed, 11+ hurt) is separate from Thursday's
+  attacks on Kyiv (8 killed); only the Friday figures are used.
+- Nvidia's $270bn figure is the market-value loss reported for the day's
+  7.8% fall (BBN Times / Medium Friday Wrap).
